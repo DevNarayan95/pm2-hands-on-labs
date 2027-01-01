@@ -1,0 +1,19 @@
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Environment files
+.env
+.env.*
+
+# Node dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/

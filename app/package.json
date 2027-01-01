@@ -1,0 +1,17 @@
+{
+  "name": "pm2-hands-on-labs",
+  "version": "1.0.0",
+  "description": "Practical PM2 learning labs using Docker",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "pm2",
+    "docker",
+    "nodejs",
+    "process-management",
+    "hands-on-labs"
+  ],
+  "license": "MIT"
+}
